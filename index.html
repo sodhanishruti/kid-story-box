@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kabir's story box</title>
+<meta name="claude:search" content="A mobile audiobook app with 100 narrated stories for a 4-year-old, in simple English or conversational Hinglish. Parents browse by theme such as self care, feelings, respect and family days out, search, filter, save favourites, set story length and reading speed, and turn music on or off. New stories can be written, or existing ones changed, by asking Claude. Bright picture-book look; also a bedtime story player, kids' podcast or read-along book.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main>
+<section id="v-stories">
+  <header class="hero"><div class="sky" id="sky"></div>
+    <div class="htxt"><h1>Kabir's story box</h1><p>100 stories for curious little listeners</p>
+    <button class="big" id="pick"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><span id="pickt">Play a story</span></button></div>
+  </header>
+  <div class="find">
+    <label class="search"><svg viewBox="0 0 24 24"><path d="M10 4a6 6 0 104 10.5l5 5 1.5-1.5-5-5A6 6 0 0010 4zm0 2a4 4 0 110 8 4 4 0 010-8z"/></svg><input id="q" type="search" placeholder="Search a story or a tag" aria-label="Search stories by name or tag" autocomplete="off"></label>
+    <button id="filt" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24"><path d="M4 7h10m4 0h2M4 17h2m4 0h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="7" r="2.5"/><circle cx="8" cy="17" r="2.5"/></svg>Filter<b id="fn"></b></button>
+  </div>
+  <div id="panel" hidden></div>
+  <div class="row scroll" id="themes" role="group" aria-label="Themes"></div>
+  <div class="row scroll small" id="topics" role="group" aria-label="Tags in this theme"></div>
+  <p class="count" id="count" aria-live="polite">Opening the story box…</p>
+  <div class="grid" id="list"></div>
+</section>
+<section id="v-favourites" hidden><h2>Favourites</h2><div class="grid" id="favs"></div></section>
+<section id="v-make" hidden><h2>Make a new story</h2>
+  <p class="lead">Pick a theme, or describe the story you want. Claude writes it for your child and it is saved here.</p>
+  <form id="mk">
+    <fieldset><legend>Theme</legend><div class="row wrap" id="mkth"></div></fieldset>
+    <label for="mko">Your idea <i>(optional if you picked a theme)</i></label>
+    <textarea id="mko" rows="4" placeholder="For example: Kabir does not want to share his new cricket bat, and a rainy day helps him change his mind"></textarea>
+    <div class="set"><span>Language</span><div class="seg" id="mkl"></div></div>
+    <div class="set"><span>Length</span><div class="step" id="mkd"></div></div>
+    <button class="big" id="mkgo">Write the story</button>
+  </form>
+  <div class="busy" id="mkb" hidden></div>
+  <h3 id="mineh" hidden>Stories you made</h3><div class="grid" id="mine"></div>
+</section>
+<section id="v-options" hidden><h2>Settings</h2><div id="opts"></div></section>
+</main>
+<button id="mini" hidden></button>
+<nav aria-label="Main"></nav>
+<div id="player" role="dialog" aria-modal="true" aria-label="Story player" hidden></div>
+<div id="toast" role="status"></div>
+<audio id="au" preload="auto"></audio>
+<script type="module" src="app.js"></script>
+</body>
+</html>

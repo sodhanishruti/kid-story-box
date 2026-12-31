@@ -1,0 +1,50 @@
+# Kabir's story box
+
+A mobile-first audiobook app with 100 narrated stories for a 4-year-old, in simple English and conversational Hinglish. It is a static site: no server and no build step.
+
+## Run it
+
+Browsers block parts of the app when `index.html` is opened directly, so serve the folder:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000.
+
+## Host it on GitHub Pages
+
+Settings → Pages → Deploy from a branch → `main`, `/ (root)`.
+
+## What is where
+
+| Path | What it holds |
+|---|---|
+| `index.html`, `app.css`, `app.js` | The app |
+| `sound.js` | Playback, background music and story sounds |
+| `art.js` | The pictures, drawn as SVG |
+| `claude.js` | Writing and changing stories; only used when the app runs inside Claude |
+| `stories.json` | Story text, tags and line timings (generated) |
+| `audio/`, `bgm/`, `sfx/` | Narration, music and sounds |
+| `tools/` | Story sources and the scripts that record them |
+
+Writing new stories, changing a story and tellings longer than 2 minutes need Claude, so those controls are hidden on any other host.
+
+## Changing a recorded story
+
+Edit the text in `tools/stories/`. Each line is `<shortest length it plays in: 1-3><voice>[?][!|~]{sound} English || Hinglish`. New Hindi words need an entry in `tools/lex.txt` (Roman spelling, Devanagari).
+
+You need Python, `ffmpeg`, and the Kokoro model files `kokoro-v1.0.onnx` and `voices-v1.0.bin` from the [kokoro-onnx releases](https://github.com/thewh1teagle/kokoro-onnx/releases) in `tools/models/`. From inside `tools/`:
+
+```bash
+pip install -r requirements.txt
+python synth.py en
+python synth.py hi
+python assemble.py
+```
+
+The first run records every line, which took about an hour. Later runs only record lines that changed. A new story also needs a line in `tempo.json`.
+
+## Credits
+
+Voices: Kokoro text-to-speech. Nature and household sounds: public-domain (CC0) clips from the ESC-50 collection; clip ids are in `tools/sfx-used.json`. Music and the lion's roar were made for this app. Parent tips are general guidance, not professional advice.
