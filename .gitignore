@@ -2,3 +2,8 @@ tools/cache/
 tools/models/
 tools/v/
 __pycache__/
+tools/google/raw/
+tools/google/app/
+tools/google/bad-*.npy
+tools/google/batches.json
+tools/google/.lk

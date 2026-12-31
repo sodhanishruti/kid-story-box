@@ -45,6 +45,19 @@ python assemble.py
 
 The first run records every line, which took about an hour. Later runs only record lines that changed. A new story also needs a line in `tempo.json`.
 
+## Recording with Google voices (optional)
+
+`tools/google/` records the same stories with Gemini text-to-speech: one narrator plus a separate voice for each character. The recordings in this repository are not made this way, and new ones stay out of it (`.gitignore`). Google's API terms do not allow use in apps meant for under-18s, so check them before sharing any recordings.
+
+You need `ffmpeg`, the packages in `tools/requirements.txt`, a key in the `GEMINI_API_KEY` environment variable (never put it in a file), and the [omnilingual 300M CTC int8 model](https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models) unpacked as `tools/models/omnilingual/`. From inside `tools/google/`:
+
+```bash
+./record-day.sh
+python join.py
+```
+
+`record-day.sh` records until the free daily limit is reached, then checks every line and queues skipped ones for the next run. `join.py` writes finished stories and their timings to `tools/google/app/`. Voices are set in `CAST` in `common.py`.
+
 ## Credits
 
 Voices: Kokoro text-to-speech. Nature and household sounds: public-domain (CC0) clips from the ESC-50 collection; clip ids are in `tools/sfx-used.json`. Music and the lion's roar were made for this app. Parent tips are general guidance, not professional advice.
