@@ -6,9 +6,10 @@ def flags(p):
   j=json.load(open(f"raw/{p['name']}.json"));ID={s['id']:s for s in S};k=6 if p['l']=='hi' else 5;out=[]
   n=len(p['lines']);T=[len(ID[s]['lines'][i][k]) for s,i in p['lines']];c=j['cut'];d=[c[i+1]-c[i] for i in range(n)]
   r=[t/max(.1,x-.7) for t,x in zip(T,d)];md=np.median(r)
+  X={(a,b,c) for a,b,c in(json.load(open('redo.json')) if os.path.exists('redo.json') else [])}   # found by ear or edge.py
   for i in range(n):
     q=r[i]/md
-    if q>3 or(T[i]>=12 and q>1.9)or(T[i]>=25 and q<.4)or i in j['bad'] or(p['l']=='en' and j['score'][i]<-2):out.append(i)
+    if (p['name'],*p['lines'][i]) in X or min(d[max(0,i-1):i+2])<.5 or q>3 or(T[i]>=12 and q>1.9)or(T[i]>=25 and q<.4)or i in j['bad'] or(p['l']=='en' and j['score'][i]<-2):out.append(i)
   return out
 def pending():
   done=set()
