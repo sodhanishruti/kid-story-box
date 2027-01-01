@@ -26,7 +26,7 @@ def req(p):
 if __name__=='__main__':
   # one model, all of today's free requests; run check.py on new batches afterwards
   model=sys.argv[1];T=[p for p in pending() if p['model']==model];D=time.strftime('%m%d%H%M')
-  for i,p in enumerate(T):p['name']=f"{p['l']}-{''.join(p['who'])}-{D}-{i:02d}"
+  for i,p in enumerate(T):p['name']=f"{p['l']}-{''.join(p['who'])}-{D}-{i:02d}";p['tx']=[ID[s]['lines'][j][6 if p['l']=='hi' else 5] for s,j in p['lines']]
   L=threading.Lock();stop=[0]
   def w():
     while 1:

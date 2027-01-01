@@ -1,12 +1,12 @@
 # joins finished Google lines into app/audio/<id>-<lang>.mp3 (48k) + timings. stories with any missing line keep the old recording.
 import subprocess,shutil;from plan import *
 O='app/';os.makedirs(O+'audio',exist_ok=True);SR=24000;PITCH=dict(k=1.06,g=1.06,b=1.08,s=1.18,L=.9)
-C={}
+C={};ID={s['id']:s for s in S}
 for p in rec():
   if not os.path.exists(f"raw/{p['name']}.json"):continue
   f=set(flags(p));c=json.load(open(f"raw/{p['name']}.json"))['cut'];x=np.load(f"raw/{p['name']}.npy")
   for m,(s,i) in enumerate(p['lines']):
-    if m not in f:C[p['l'],s,i]=x[int(c[m]*SR):int(c[m+1]*SR)]
+    if m not in f and fresh(ID,p,m):C[p['l'],s,i]=x[int(c[m]*SR):int(c[m+1]*SR)]
 def trim(x):
   a=np.abs(x.astype(np.float32)/32768);r=np.sqrt(np.convolve(a**2,np.ones(480)/480,'same'));k=np.where(r>.012)[0]
   return x[max(0,k[0]-1200):k[-1]+2400] if len(k) else x
@@ -33,8 +33,15 @@ if __name__=='__main__':
   from concurrent.futures import ThreadPoolExecutor
   J=[(s,l) for s in S for l in('hi','en')]
   with ThreadPoolExecutor(3) as p:R=list(p.map(lambda a:one(*a),J))
-  new=[]
+  new=[];OUT=json.load(open(R+'stories.json'));ok={j[0]['id'] for j,r in zip(J,R) if r};have={s['id'] for s in OUT};OUT=[dict(json.loads(json.dumps(s)),tm={}) for s in S if s['id'] not in have and s['id'] in ok]+OUT
+  OID={s['id']:s for s in OUT}   # stories not finished keep their old text, audio and timings; brand new ones appear once recorded
+  for s in S:
+    if s['id'] in OID:OID[s['id']]['hi']=s['hi']
   for (s,l),r in zip(J,R):
-    if r:s['tm'][l]=r[0];new.append(f"{s['id']}-{l}");print(s['id'],l,'tempo',round(r[1],2),'sec at 1/1.5/2 min',r[2])
-  json.dump(new,open(O+'new.json','w'));open(O+'stories.json','w').write('[\n'+',\n'.join(json.dumps(s,ensure_ascii=False,separators=(',',':')) for s in S)+'\n]')
-  print('stories with new voice',len(new),'of 200; lines ready',len(C),'of 3264')
+    if r:
+      o=OID[s['id']];o['tm'][l]=r[0]
+      if l=='hi':
+        for a,b in zip(o['lines'],s['lines']):a[6]=b[6]
+      new.append(f"{s['id']}-{l}");print(s['id'],l,'tempo',round(r[1],2),'sec at 1/1.5/2 min',r[2])
+  json.dump(new,open(O+'new.json','w'));open(O+'stories.json','w').write('[\n'+',\n'.join(json.dumps(s,ensure_ascii=False,separators=(',',':')) for s in OUT)+'\n]')
+  print('stories with new voice',len(new),'of',2*len(S),'; lines ready',len(C),'of',sum(2*len(s['lines']) for s in S))

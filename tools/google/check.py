@@ -1,6 +1,6 @@
 import sys;from common import *;from plan import rec;from align import *
 ID={s['id']:s for s in S};p=[p for p in rec() if p['name']==sys.argv[1]][0]
-x=np.load(f"raw/{p['name']}.npy");k=6 if p['l']=='hi' else 5;tx=[dev(ID[s]['lines'][i][k]) if p['l']=='hi' else ID[s]['lines'][i][k] for s,i in p['lines']]
+x=np.load(f"raw/{p['name']}.npy");tx=[dev(t) if p['l']=='hi' else t for t in p['tx']]
 r=align(x,tx);g=pauses(x,mn=.12);cut=[0.];bad=[]
 for i in range(len(r)-1):
   c=[(b-a,a,b) for a,b in g if b>r[i][1]-.3 and a<r[i+1][0]+.3]

@@ -1,235 +1,235 @@
-# brush-song|The Toothbrush Song|Toothbrush Ka Gaana|self|Brushing|play|toothbrush
-1n Kabir was four, and he was good at so many things. He could count to twenty. He could name every dinosaur. || Kabir chaar saal ka tha, aur usey bahut kuch aata tha. Wo bees tak count kar sakta tha. Usey har dinosaur ka naam yaad tha.
-1n But every morning, when Mamma held out his toothbrush, Kabir hid behind the curtain. || Lekin har subah, jab Mamma toothbrush deti thi, Kabir curtain ke peeche chhup jaata tha.
-2k! No brushing today! My teeth are fine! || Aaj brushing nahi! Mere teeth bilkul theek hain!
-2n One day he skipped it. Then the next day too. His teeth felt a little fuzzy, like a tiny carpet. || Ek din usne brush nahi kiya. Phir agle din bhi nahi. Uske teeth thode ajeeb lagne lage, jaise chhota sa carpet.
-1n At school, Kabir ran to tell his friend Zoya a secret. Zoya took one small step back. || School mein Kabir apni friend Zoya ko ek secret batane bhaaga. Zoya ek kadam peeche ho gayi.
-1g Kabir, your mouth smells like old onions. || Kabir, tumhare mouth se purane onion jaisi smell aa rahi hai.
-1n~ Kabir closed his mouth. And when he bit his apple, ouch! One tooth hurt. || Kabir ne apna mouth band kar liya. Aur jab usne apple khaaya, ouch! Ek tooth mein dard hua.
-2n That evening he told Mamma everything. She did not scold him. She sat down beside him. || Shaam ko usne Mamma ko sab bataya. Mamma ne daanta nahi. Wo uske paas baith gayi.
-1m Food likes to hide between your teeth, Kabir. Tiny germs come to eat it, and that makes teeth hurt. Your brush sends them away. || Khaana teeth ke beech mein chhup jaata hai, Kabir. Chhote chhote germs usey khaane aate hain, aur phir teeth mein dard hota hai. Brush un germs ko bhaga deta hai.
-2n!{brush} So they made up a song. Brush the top, brush the low, round and round and nice and slow! || Toh dono ne ek gaana banaya. Upar brush, neeche brush, gol gol gol, dheere dheere brush!
-1n Next morning, Kabir's mouth felt fresh as mint. He told Zoya his secret, and this time she leaned in close. || Agli subah Kabir ka mouth ekdum fresh tha. Usne Zoya ko apna secret bataya, aur is baar Zoya paas aa gayi.
-1k My teeth work hard for me. So I take care of them, morning and night. || Mere teeth mere liye itna kaam karte hain. Isliye main unka khayal rakhta hoon, subah bhi aur raat ko bhi.
-3n? Can you sing the brushing song too? Brush the top, brush the low. Now show me your shiny teeth! || Kya tum bhi brushing song gaa sakte ho? Upar brush, neeche brush. Ab mujhe apne shiny teeth dikhao!
-# sugar-bugs|The Midnight Tooth Party|Raat Ki Tooth Party|self,night|Brushing|night|tooth
-1n It was bedtime. Kabir had just finished a sweet mango milkshake. He was warm and sleepy. || Sone ka time tha. Kabir ne abhi abhi meetha mango milkshake piya tha. Usey neend aa rahi thi.
+# brush-song|The Toothbrush Song|Toothbrush Ka Song|self|Brushing|play|toothbrush
+1n Kabir was four, and he was good at so many things. He could count to twenty. He could name every dinosaur. || Kabir was four, aur usey bahut kuch aata tha. Wo one to twenty count kar sakta tha. Usey every dinosaur ka naam pata tha.
+1n But every morning, when Mamma held out his toothbrush, Kabir hid behind the curtain. || Lekin every morning, jab Mamma toothbrush deti thi, Kabir curtain ke peeche hide ho jaata tha.
+2k! No brushing today! My teeth are fine! || No brushing today! My teeth are fine, bilkul fine!
+2n One day he skipped it. Then the next day too. His teeth felt a little fuzzy, like a tiny carpet. || One day usne brush nahi kiya. Next day bhi nahi. Uske teeth thode funny lagne lage, like a tiny carpet.
+1n At school, Kabir ran to tell his friend Zoya a secret. Zoya took one small step back. || School mein Kabir apni friend Zoya ko ek secret batane gaya. Zoya took one small step back.
+1g Kabir, your mouth smells like old onions. || Kabir, your mouth smells like old onions. Chhee!
+1n~ Kabir closed his mouth. And when he bit his apple, ouch! One tooth hurt. || Kabir ne apna mouth close kar liya. Aur jab usne apple khaaya, ouch! One tooth was hurting.
+2n That evening he told Mamma everything. She did not scold him. She sat down beside him. || Evening mein usne Mamma ko everything bataya. Mamma was not angry. Wo uske paas baith gayi.
+1m Food likes to hide between your teeth, Kabir. Tiny germs come to eat it, and that makes teeth hurt. Your brush sends them away. || Food teeth mein hide ho jaata hai, Kabir. Tiny germs come to eat it, aur phir teeth hurt karte hain. Brush bolta hai, go away, germs!
+2n!{brush} So they made up a song. Brush the top, brush the low, round and round and nice and slow! || Toh dono ne ek song banaya. Brush the top, brush the low, round and round and nice and slow!
+1n Next morning, Kabir's mouth felt fresh as mint. He told Zoya his secret, and this time she leaned in close. || Next morning Kabir ka mouth ekdum fresh tha. Usne Zoya ko apna secret bataya, aur this time Zoya came very close.
+1k My teeth work hard for me. So I take care of them, morning and night. || My teeth work hard for me. Isliye main unki care karta hoon, every morning and every night.
+3n? Can you sing the brushing song too? Brush the top, brush the low. Now show me your shiny teeth! || Kya tum bhi brushing song gaa sakte ho? Brush the top, brush the low. Ab mujhe apne shiny teeth dikhao!
+# sugar-bugs|The Midnight Tooth Party|Night Ki Tooth Party|self,night|Brushing|night|tooth
+1n It was bedtime. Kabir had just finished a sweet mango milkshake. He was warm and sleepy. || It was bedtime. Kabir ne abhi sweet mango milkshake piya tha. Wo warm aur sleepy tha.
 1p Teeth first, then story! || Pehle teeth, phir story!
-1k I brushed in the morning, Papa. I will skip it tonight. || Maine subah brush kiya tha, Papa. Aaj raat ko nahi karunga.
+1k I brushed in the morning, Papa. I will skip it tonight. || Maine morning mein brush kiya tha, Papa. Not tonight!
 1n~ And before Papa could answer, Kabir was asleep. || Aur Papa kuch bolte, usse pehle Kabir so gaya.
-2n~{magic} In his dream, Kabir became as small as a grain of rice. He was standing inside his own mouth! || Sapne mein Kabir chawal ke daane jitna chhota ho gaya. Wo apne hi mouth ke andar khada tha!
-1s! Party, party! He forgot to brush! There is mango milkshake everywhere! || Party, party! Wo brush karna bhool gaya! Har jagah mango milkshake hai!
-1n Little sugar bugs were dancing on his teeth. They had tiny hammers. Tap, tap, tap. || Chhote chhote sugar bugs uske teeth par dance kar rahe the. Unke paas chhote hammer the. Tap, tap, tap.
-2k Stop! That is my favourite biting tooth! || Ruko! Ye mera favourite tooth hai!
-2s Then why did you leave us dinner all night long? || Toh tumne humare liye raat bhar ka dinner kyun chhoda?
-1n Kabir woke up. His mouth felt sticky. He tiptoed to Papa. || Kabir uth gaya. Uska mouth chipchipa lag raha tha. Wo dheere se Papa ke paas gaya.
-1k~ Papa, can we end the party in my mouth? || Papa, kya hum mere mouth ki party band kar sakte hain?
-1n{brush} Papa smiled, and they brushed together. Swish, swish, spit. The bugs were gone. || Papa muskuraye, aur dono ne saath mein brush kiya. Swish, swish, thoo. Saare bugs gayab.
-2p At night we sleep for many hours. That is why night brushing matters the most. || Raat ko hum bahut der tak sote hain. Isliye raat ka brush sabse zaroori hai.
-1n~ Now Kabir says good night to his teeth, one by one. And his teeth sleep clean and quiet, just like him. || Ab Kabir har raat apne teeth ko good night bolta hai. Aur uske teeth bhi saaf hokar aaram se sote hain, bilkul Kabir ki tarah.
-3n?~ What do you say to your teeth before you sleep? Whisper good night to them. || Tum sone se pehle apne teeth ko kya bolte ho? Unhe dheere se good night bolo.
+2n~{magic} In his dream, Kabir became as small as a grain of rice. He was standing inside his own mouth! || Dream mein Kabir tiny ho gaya, like a grain of rice. Wo apne hi mouth ke andar tha!
+1s! Party, party! He forgot to brush! There is mango milkshake everywhere! || Party, party! Wo brush karna bhool gaya! Mango milkshake is everywhere!
+1n Little sugar bugs were dancing on his teeth. They had tiny hammers. Tap, tap, tap. || Little sugar bugs uske teeth par dance kar rahe the. They had tiny hammers. Tap, tap, tap.
+2k Stop! That is my favourite biting tooth! || Stop! That is my favourite tooth!
+2s Then why did you leave us dinner all night long? || Toh tumne humare liye dinner kyun chhoda, all night long?
+1n Kabir woke up. His mouth felt sticky. He tiptoed to Papa. || Kabir woke up. Uska mouth sticky lag raha tha. Wo slowly Papa ke paas gaya.
+1k~ Papa, can we end the party in my mouth? || Papa, mere mouth ki party ko stop kar sakte hain?
+1n{brush} Papa smiled, and they brushed together. Swish, swish, spit. The bugs were gone. || Papa ne smile kiya, aur they brushed together. Swish, swish, spit. Bugs all gone.
+2p At night we sleep for many hours. That is why night brushing matters the most. || At night hum bahut der tak sote hain. Isliye night brushing is the most important.
+1n~ Now Kabir says good night to his teeth, one by one. And his teeth sleep clean and quiet, just like him. || Ab Kabir every night apne teeth ko good night bolta hai, one by one. Aur uske teeth bhi clean aur quiet sote hain, just like him.
+3n?~ What do you say to your teeth before you sleep? Whisper good night to them. || Tum sone se pehle apne teeth ko kya bolte ho? Unhe softly good night bolo.
 # bubble-boat|The Bubble Boat|Bubble Wali Boat|self|Bathing|play|bath
-1n Kabir loved the park. He loved mud pies, dry leaves and the big sandpit. || Kabir ko park bahut pasand tha. Usey mitti ke cake, sookhe patte aur sandpit, sab pasand tha.
-1n But when it was bath time, Kabir turned into a statue. || Lekin nahane ke time par Kabir statue ban jaata tha.
-1k Statues do not take baths. || Statue nahate nahi hain.
-2n So Mamma let him wait. The sand sat in his hair. The mud sat on his knees. || Toh Mamma ne thoda wait kiya. Sand uske baalon mein tha. Mitti uske ghutnon par thi.
-1n That night, the bed felt scratchy. His neck itched. His back itched. Even his toes itched! || Us raat bed par kuch chubh raha tha. Gardan par khujli. Peeth par khujli. Pairon mein bhi khujli!
+1n Kabir loved the park. He loved mud pies, dry leaves and the big sandpit. || Kabir loved the park. Usey mud ke cakes, dry leaves aur big sandpit, sab pasand tha.
+1n But when it was bath time, Kabir turned into a statue. || Lekin bath time par Kabir statue ban jaata tha.
+1k Statues do not take baths. || No, statues bath nahi lete.
+2n So Mamma let him wait. The sand sat in his hair. The mud sat on his knees. || Toh Mamma ne wait kiya. There was sand in his hair. There was mud on his knees. Sab dirty!
+1n That night, the bed felt scratchy. His neck itched. His back itched. Even his toes itched! || Us night bed scratchy lag raha tha. His neck was itchy. His back was itchy. Toes bhi itchy!
 1k~ Mamma, my skin is not letting me sleep. || Mamma, meri skin mujhe sone nahi de rahi.
-1m Your skin worked all day in the park. Now it is tired and dusty. It needs a bath to rest. || Tumhari skin ne poora din park mein kaam kiya. Ab wo thaki hui hai aur us par dhool hai. Usey aaram ke liye bath chahiye.
-1n!{water} Splash! The warm water made a sea. A plastic mug became a boat. The soap bubbles became clouds. || Chhapaak! Garam paani samundar ban gaya. Plastic mug boat ban gaya. Soap ke bubbles baadal ban gaye.
-2k! Captain Kabir is washing behind the ears! Captain Kabir is washing between the toes! || Captain Kabir kaan ke peeche dho raha hai! Captain Kabir pairon ki ungliyan dho raha hai!
-2n And down the drain went the sand, the mud, and all the itches. || Aur sand, mitti, aur saari khujli, sab paani ke saath chali gayi.
-1n~ Kabir climbed into his bed. It was soft again. He smelled like soap and sleepy clouds. || Kabir apne bed par gaya. Bed phir se soft lag raha tha. Usme se soap ki achhi khushboo aa rahi thi.
-1k~ I play, then I wash, then my skin says thank you. || Main khelta hoon, phir nahata hoon, aur meri skin mujhe thank you bolti hai.
-3n? If your bath was a sea, what boat would you sail? Tell me about it. || Agar tumhara bath ek samundar hota, toh tum kaunsi boat chalate? Mujhe batao.
+1m Your skin worked all day in the park. Now it is tired and dusty. It needs a bath to rest. || Tumhari skin ne all day park mein kaam kiya. Now it is tired and dusty. Usey bath chahiye.
+1n!{water} Splash! The warm water made a sea. A plastic mug became a boat. The soap bubbles became clouds. || Chhapaak! Warm water big sea ban gaya. Plastic mug boat ban gaya. Soap bubbles clouds ban gaye.
+2k! Captain Kabir is washing behind the ears! Captain Kabir is washing between the toes! || Captain Kabir is washing behind the ears! Captain Kabir toes bhi wash kar raha hai!
+2n And down the drain went the sand, the mud, and all the itches. || Aur sand, mud, aur saari itching, sab paani ke saath chali gayi. All gone!
+1n~ Kabir climbed into his bed. It was soft again. He smelled like soap and sleepy clouds. || Kabir apne bed par gaya. It was soft again. Kabir se soap ki yummy smell aa rahi thi.
+1k~ I play, then I wash, then my skin says thank you. || First I play, then I wash, aur phir meri skin mujhe thank you bolti hai.
+3n? If your bath was a sea, what boat would you sail? Tell me about it. || Agar tumhara bath ek big sea hota, toh tum kaunsi boat chalate? Mujhe batao.
 # stinky-socks|Kabir and the Mystery Smell|Kabir Aur Mystery Smell|self|Bathing|play|sock
-1n Kabir was a detective. He had a paper hat and a magnifying glass. || Kabir ek detective tha. Uske paas paper ki cap thi aur ek magnifying glass.
-1n One Saturday he was so busy with his cases that he said no to his bath. And no to fresh clothes. || Ek Saturday wo itna busy tha ki usne nahane se mana kar diya. Aur saaf kapdon se bhi mana kar diya.
-2k Detectives have no time for baths! || Detectives ke paas nahane ka time nahi hota!
-2n By Sunday, there was a strange smell in the house. Something between wet socks and old cheese. || Sunday tak ghar mein ek ajeeb smell aa rahi thi. Thodi geele socks jaisi, thodi purane cheese jaisi.
-1k! A mystery! I will find the smell! || Ek mystery! Main is smell ko dhoondh lunga!
-1n He sniffed the shoe rack. Not there. He sniffed the dustbin. Not there. But wherever Kabir went, the smell went too. || Usne shoe rack ko soongha. Wahan nahi thi. Usne dustbin ko soongha. Wahan bhi nahi. Lekin jahan Kabir jaata, smell bhi wahan jaati.
-1n His friend Dev came to play, and held his nose. || Uska friend Dev khelne aaya, aur usne apni naak pakad li.
-1b Shall we play later, Kabir? My nose is not happy. || Hum baad mein khelein, Kabir? Meri naak khush nahi hai.
-1n~ Dev went home. Kabir felt lonely. Then he sniffed his own arm. Oh! || Dev ghar chala gaya. Kabir ko akela laga. Phir usne apna hi haath soongha. Oh!
-1k Papa, I solved the mystery. The smell is me. || Papa, mystery solve ho gayi. Wo smell toh main hoon.
-2p Every body sweats when it runs and plays. Sweat is not bad. It just needs washing off, every day. || Khelne se sabko paseena aata hai. Paseena buri cheez nahi hai. Bas usey roz dhona hota hai.
-1n{water} So Kabir had a long bath and put on a fresh T-shirt. Then he called Dev. || Toh Kabir achhe se nahaya aur usne saaf T-shirt pehni. Phir usne Dev ko bulaya.
-2b! You smell like lemons! Let us play! || Tumse toh lemon jaisi khushboo aa rahi hai! Chalo khelte hain!
-1k Case closed. A clean detective is a happy detective. || Case khatam. Saaf detective, khush detective.
-3n? What does your soap smell like? Take a big sniff and tell me. || Tumhare soap ki khushboo kaisi hai? Lambi saans lo aur mujhe batao.
-# glitter-germs|The Glitter That Travelled|Glitter Ka Safar|self|Washing hands|play|hands
-1n Kabir's class made glitter stars today. Kabir used the most glitter of all. || Aaj Kabir ki class ne glitter wale stars banaye. Kabir ne sabse zyada glitter lagaya.
-1f Hands, please, everyone! Time to wash. || Chalo bachhon, ab sab haath dho lo!
-1k~ I will just wipe them on my shorts. || Main bas shorts par ponchh leta hoon.
-1n He touched the door. Glitter! He shook hands with Dev. Glitter! He scratched his nose. Glitter on his nose! || Usne door ko touch kiya. Glitter! Usne Dev se haath milaya. Glitter! Usne naak khujayi. Naak par bhi glitter!
-2n At snack time, there was glitter on his idli. Crunch. Yuck! || Snack time par uski idli par bhi glitter tha. Crunch. Chhee!
-2k How did it go everywhere? || Ye har jagah kaise pahunch gaya?
-1f Glitter travels on hands, Kabir. And do you know what else travels just like that? Germs. Only, we cannot see them. || Glitter haathon par safar karta hai, Kabir. Aur pata hai aur kaun aise hi safar karta hai? Germs. Bas wo humein dikhte nahi.
-1n Kabir looked at his hands. The next day, Dev had a tummy ache and stayed home. Kabir thought about the invisible germs. || Kabir ne apne haathon ko dekha. Agle din Dev ke pet mein dard tha aur wo school nahi aaya. Kabir un germs ke baare mein sochne laga jo dikhte nahi.
-2k~ I do not want to give my friends a tummy ache. || Main apne friends ko pet dard nahi dena chahta.
-1n!{water} So he went to the tap. Palms together, backs of hands, between the fingers, thumbs too! He counted to twenty. || Toh wo tap ke paas gaya. Dono haath milake, haath ke peeche, ungliyon ke beech mein, aur thumbs bhi! Usne bees tak count kiya.
-2n The last speck of glitter swirled away. || Glitter ka aakhri tukda bhi paani ke saath chala gaya.
-1k When I wash my hands, I take care of me, and of my friends too. || Jab main haath dhota hoon, toh apna bhi khayal rakhta hoon, aur apne friends ka bhi.
-3n? Let us count to twenty and rub our hands together. Ready? Which finger is the hardest to wash? || Chalo haath ragadte hain aur bees tak count karte hain. Ready? Kaunsi ungli dhona sabse mushkil hai?
-# dosa-hands|Wash First, Dosa Next|Pehle Haath, Phir Dosa|self|Washing hands|play|dosa
-1n Sizzle, sizzle! Papa was making dosas. Golden, round and crisp. || Chhan, chhan! Papa dosa bana rahe the. Golden, gol aur crispy.
-1n Kabir ran in from playing football. His tummy was growling. || Kabir football khelkar bhaagta hua aaya. Usey bahut bhookh lagi thi.
-1p Hands first, champion. || Pehle haath, champion.
-1k! But the dosa is hot now! My hands look clean! || Lekin dosa abhi garam hai! Mere haath toh saaf dikh rahe hain!
-1n Papa turned to flip the next dosa. And Kabir ate three bites, very fast. || Papa agla dosa palatne lage. Aur Kabir ne jaldi se teen bite kha liye.
-2n Those hands had touched the ball, the grass, the gate, and one very friendly dog. || Un haathon ne ball ko touch kiya tha, grass ko, gate ko, aur ek pyaare se dog ko bhi.
-1n~ At night, Kabir's tummy went gurgle and twist. It hurt. He missed school the next day. || Raat ko Kabir ke pet mein gud gud hua. Bahut dard hua. Agle din wo school nahi ja paaya.
-2n~ And it was the day of the big class picnic. || Aur usi din class ki badi picnic thi.
-1k~ Papa, did the dosa do this? || Papa, kya ye dosa ki wajah se hua?
-1p Not the dosa, my love. Germs rode in on your hands. Soap would have stopped them at the door. || Dosa se nahi, beta. Tumhare haathon par germs baithe the. Soap unhe pehle hi rok deta.
-2n Kabir rested and sipped water. Slowly his tummy felt better. || Kabir ne aaram kiya aur paani piya. Dheere dheere uska pet theek ho gaya.
-1n{water} On Sunday, Papa made dosas again. This time Kabir went straight to the sink. Front, back, in between. || Sunday ko Papa ne phir se dosa banaya. Is baar Kabir seedha sink ke paas gaya. Aage, peeche, beech mein.
-1k! Now my hands are ready for dosa! || Ab mere haath dosa ke liye ready hain!
-2n And he ate every crispy bite, with a happy, quiet tummy. || Aur usne poora crispy dosa khaaya, aur uska pet bhi khush raha.
-3n? When should we wash our hands? Before eating, after the toilet, and when else? || Humein haath kab kab dhone chahiye? Khaane se pehle, toilet ke baad, aur kab?
+1n Kabir was a detective. He had a paper hat and a magnifying glass. || Kabir was a detective. Uske paas paper hat thi aur ek magnifying glass.
+1n One Saturday he was so busy with his cases that he said no to his bath. And no to fresh clothes. || Ek Saturday Kabir bahut busy tha. Usne bola, no bath today! Aur fresh clothes? No, no!
+2k Detectives have no time for baths! || Detectives have no time for baths, Mamma!
+2n By Sunday, there was a strange smell in the house. Something between wet socks and old cheese. || By Sunday ghar mein ek funny smell thi. Thodi wet socks jaisi, thodi old cheese jaisi.
+1k! A mystery! I will find the smell! || A mystery! Main is smell ko find karunga!
+1n He sniffed the shoe rack. Not there. He sniffed the dustbin. Not there. But wherever Kabir went, the smell went too. || Usne shoe rack ko smell kiya. Not there. Usne dustbin ko smell kiya. Not there. Lekin jahan Kabir jaata, smell bhi wahan jaati.
+1n His friend Dev came to play, and held his nose. || Uska friend Dev came to play, aur usne apni nose pakad li.
+1b Shall we play later, Kabir? My nose is not happy. || Can we play later, Kabir? Meri nose happy nahi hai.
+1n~ Dev went home. Kabir felt lonely. Then he sniffed his own arm. Oh! || Dev went home. Kabir ko lonely laga. Phir usne apna hi arm smell kiya. Oh!
+1k Papa, I solved the mystery. The smell is me. || Papa, I solved the mystery. Wo smell toh main hoon.
+2p Every body sweats when it runs and plays. Sweat is not bad. It just needs washing off, every day. || When we run and play, sabko sweat aata hai. Sweat is not bad. Bas usey every day wash karna hai.
+1n{water} So Kabir had a long bath and put on a fresh T-shirt. Then he called Dev. || Toh Kabir had a long bath aur fresh T-shirt pehni. Phir usne Dev ko bulaya.
+2b! You smell like lemons! Let us play! || You smell like lemons! Chalo, let's play!
+1k Case closed. A clean detective is a happy detective. || Case closed. Clean detective is a happy detective!
+3n? What does your soap smell like? Take a big sniff and tell me. || Tumhara soap kaisa smell karta hai? Take a big sniff aur mujhe batao.
+# glitter-germs|The Glitter That Travelled|Glitter Ki Long Trip|self|Washing hands|play|hands
+1n Kabir's class made glitter stars today. Kabir used the most glitter of all. || Today Kabir's class ne glitter stars banaye. Kabir ne sabse zyada glitter lagaya.
+1f Hands, please, everyone! Time to wash. || Chalo, everyone! Time to wash hands!
+1k~ I will just wipe them on my shorts. || Main bas shorts par wipe kar leta hoon.
+1n He touched the door. Glitter! He shook hands with Dev. Glitter! He scratched his nose. Glitter on his nose! || Usne door ko touch kiya. Glitter! Usne Dev se haath milaya. Glitter! Usne nose scratch ki. Glitter on his nose!
+2n At snack time, there was glitter on his idli. Crunch. Yuck! || Snack time par uski idli par bhi glitter tha. Crunch. Yuck!
+2k How did it go everywhere? || How did it go everywhere?
+1f Glitter travels on hands, Kabir. And do you know what else travels just like that? Germs. Only, we cannot see them. || Glitter hands par travel karta hai, Kabir. And do you know what else travels like that? Germs. Bas, we cannot see them.
+1n Kabir looked at his hands. The next day, Dev had a tummy ache and stayed home. Kabir thought about the invisible germs. || Kabir ne apne hands ko dekha. Next day Dev had a tummy ache, aur wo school nahi aaya. Kabir ne socha, oh, invisible germs!
+2k~ I do not want to give my friends a tummy ache. || Main apne friends ko tummy ache nahi dena chahta.
+1n!{water} So he went to the tap. Palms together, backs of hands, between the fingers, thumbs too! He counted to twenty. || Toh wo tap ke paas gaya. Front of hands, back of hands, between the fingers, aur thumbs too! Usne twenty tak count kiya.
+2n The last speck of glitter swirled away. || Aur last tiny glitter? Paani ke saath, all gone.
+1k When I wash my hands, I take care of me, and of my friends too. || Jab main hands wash karta hoon, toh apni care karta hoon, and my friends too.
+3n? Let us count to twenty and rub our hands together. Ready? Which finger is the hardest to wash? || Chalo, rub your hands aur twenty tak count karo. Ready? Kaunsi finger wash karna sabse hard hai?
+# dosa-hands|Wash First, Dosa Next|Pehle Hand Wash, Phir Dosa|self|Washing hands|play|dosa
+1n Sizzle, sizzle! Papa was making dosas. Golden, round and crisp. || Chhan, chhan! Papa dosa bana rahe the. Golden, round aur crispy.
+1n Kabir ran in from playing football. His tummy was growling. || Kabir football khelkar run karta hua aaya. His tummy was very hungry.
+1p Hands first, champion. || Hands first, champion.
+1k! But the dosa is hot now! My hands look clean! || But the dosa is hot now! Dekho, my hands look clean!
+1n Papa turned to flip the next dosa. And Kabir ate three bites, very fast. || Papa next dosa flip karne lage. Aur Kabir ne three bites kha liye, very fast.
+2n Those hands had touched the ball, the grass, the gate, and one very friendly dog. || Un hands ne ball ko touch kiya tha, grass ko, gate ko, and one very friendly dog.
+1n~ At night, Kabir's tummy went gurgle and twist. It hurt. He missed school the next day. || At night Kabir ke tummy mein gud gud hua. It hurt a lot. Next day wo school nahi ja paaya.
+2n~ And it was the day of the big class picnic. || Aur usi din class ki big picnic thi. Oh no!
+1k~ Papa, did the dosa do this? || Papa, did the dosa do this?
+1p Not the dosa, my love. Germs rode in on your hands. Soap would have stopped them at the door. || Not the dosa, beta. Germs tumhare hands par baithe the. Soap unhe door par hi stop kar deta.
+2n Kabir rested and sipped water. Slowly his tummy felt better. || Kabir ne rest kiya aur paani piya. Slowly his tummy felt better.
+1n{water} On Sunday, Papa made dosas again. This time Kabir went straight to the sink. Front, back, in between. || Sunday ko Papa ne phir se dosa banaya. This time Kabir seedha sink ke paas gaya. Front, back, in between.
+1k! Now my hands are ready for dosa! || Ab mere hands dosa ke liye ready hain!
+2n And he ate every crispy bite, with a happy, quiet tummy. || Aur usne every crispy bite khaaya, with a happy, quiet tummy.
+3n? When should we wash our hands? Before eating, after the toilet, and when else? || Humein hands kab wash karne chahiye? Before eating, after the toilet, aur kab?
 # rainbow-plate|The Rainbow Plate|Rainbow Wali Plate|self|Healthy eating|play|plate
-1n Kabir liked white food. White rice, white bread, white pasta. || Kabir ko safed khaana pasand tha. Safed chawal, safed bread, safed pasta.
-2k No green. No orange. No, thank you. || Green nahi. Orange nahi. No, thank you.
-1n Every day, the beans and carrots stayed on his plate, looking a little sad. || Har din beans aur carrots plate mein hi reh jaate the, thode udaas se.
-2n On Sports Day practice, Kabir ran fast at the start. But halfway, his legs felt like noodles. || Sports Day ki practice mein Kabir shuru mein tez bhaaga. Lekin aadhe raaste mein uske pair noodles jaise ho gaye.
-1n At the playground he felt tired. He sat on the bench while everybody else climbed. || Playground mein wo thak gaya. Sab log climb kar rahe the, aur wo bench par baitha tha.
-1k~ Mamma, why is my energy finished? || Mamma, meri energy khatam kyun ho gayi?
-1m Every colour of food gives you something different. Orange helps your eyes. Green makes you strong inside. Your body is waiting for its colours. || Khaane ka har colour humein kuch alag deta hai. Orange aankhon ke liye achha hai. Green humein andar se strong banata hai. Tumhari body apne colours ka wait kar rahi hai.
-1n! So they went to the shop to catch a rainbow. Red tomato, orange carrot, yellow mango, green peas, purple beetroot! || Toh dono shop gaye, rainbow pakadne. Red tomato, orange carrot, yellow mango, green peas, purple beetroot!
-1n At home, Kabir made a rainbow on his plate. Then he ate it, one stripe at a time. || Ghar aakar Kabir ne plate par rainbow banaya. Phir usne ek ek karke sab khaaya.
+1n Kabir liked white food. White rice, white bread, white pasta. || Kabir ko white food pasand tha. White rice, white bread, white pasta.
+2k No green. No orange. No, thank you. || No green. No orange. Nahi, thank you.
+1n Every day, the beans and carrots stayed on his plate, looking a little sad. || Every day beans aur carrots plate mein hi reh jaate the, looking a little sad.
+2n On Sports Day practice, Kabir ran fast at the start. But halfway, his legs felt like noodles. || Sports Day practice mein Kabir start mein fast bhaaga. But phir his legs felt like noodles.
+1n At the playground he felt tired. He sat on the bench while everybody else climbed. || Playground mein wo tired ho gaya. Everyone was climbing, aur wo bench par baitha tha.
+1k~ Mamma, why is my energy finished? || Mamma, why is my energy finished?
+1m Every colour of food gives you something different. Orange helps your eyes. Green makes you strong inside. Your body is waiting for its colours. || Every colour humein kuch different deta hai. Orange helps your eyes. Green makes you strong inside. Tumhari body apne colours ka wait kar rahi hai.
+1n! So they went to the shop to catch a rainbow. Red tomato, orange carrot, yellow mango, green peas, purple beetroot! || Toh dono shop gaye, rainbow catch karne. Red tomato, orange carrot, yellow mango, green peas, purple beetroot!
+1n At home, Kabir made a rainbow on his plate. Then he ate it, one stripe at a time. || Ghar par Kabir ne plate mein rainbow banaya. Phir usne sab khaaya, one by one.
 2k! The purple one made my tongue purple! || Purple wale ne meri tongue ko purple kar diya!
-1n Day after day he ate his colours. And on Sports Day, his legs did not feel like noodles at all. || Har din usne apne colours khaaye. Aur Sports Day par uske pair bilkul noodles jaise nahi lage.
+1n Day after day he ate his colours. And on Sports Day, his legs did not feel like noodles at all. || Every day usne apne colours khaaye. Aur Sports Day par? No noodle legs at all!
 1k! I have a rainbow inside me! || Mere andar ek rainbow hai!
-3n? What colours did you eat today? Can you find one more colour for tomorrow? || Aaj tumne kaun kaun se colours khaaye? Kal ke liye ek naya colour socho.
-# red-car-fuel|The Little Car and the Cola|Chhoti Car Aur Cola|self|Less junk|adventure|car
-1n Kabir had a little red car called Zoom. At night, Kabir dreamed that Zoom could talk. || Kabir ke paas ek chhoti red car thi, Zoom. Ek raat Kabir ne sapna dekha ki Zoom baat kar sakti hai.
-1s! Kabir, I am thirsty! Give me some of your cola! || Kabir, mujhe pyaas lagi hai! Mujhe apna cola do na!
-2k Good idea! Cola is so fizzy and fun! || Achha idea hai! Cola mein kitne bubbles hain!
-2n Kabir had drunk cola at the party, and he had asked for more, and more. || Kabir ne party mein cola piya tha, aur usne aur maanga, aur maanga.
-1n{engine} Zoom drank it all. Vroom! She raced off like a rocket. || Zoom ne sab pee liya. Vroom! Wo rocket ki tarah bhaagi.
-1n Then, cough, cough, splutter. Zoom stopped in the middle of the road. || Phir, khau, khau, phut phut. Zoom road ke beech mein ruk gayi.
-1s~ I have bubbles in my engine. I feel wobbly and cross. || Mere engine mein bubbles hain. Mujhe achha nahi lag raha, aur gussa bhi aa raha hai.
-2k~ That is how I felt after the party too. First jumpy, then grumpy. || Party ke baad mujhe bhi aisa hi laga tha. Pehle bahut energy, phir bahut gussa.
-1n A kind mechanic aunty opened the bonnet and shook her head. || Ek mechanic aunty ne bonnet khola aur sir hilaya.
-1f Engines need the right fuel. Sweet and fizzy is only for a very small treat. || Engine ko sahi fuel chahiye. Meetha aur fizzy bas kabhi kabhi, thoda sa.
-1n{engine} She cleaned out the cola and filled in good fuel. Zoom hummed, soft and strong, all the way home. || Unhone cola saaf kiya aur achha fuel bhara. Zoom aaram se ghar tak chalti rahi.
-1n In the morning, Kabir asked for coconut water. || Subah Kabir ne coconut water maanga.
-1k My tummy is an engine. I will give it good fuel, so I can go far. || Mera pet bhi ek engine hai. Main usey achha fuel dunga, taaki main dur tak ja sakun.
-3n? What is your favourite good fuel? Banana? Curd rice? Make your engine sound for me! || Tumhara favourite achha fuel kya hai? Banana? Curd rice? Apne engine ki awaaz sunao!
-# chips-mountain|The Chips Mountain|Chips Ka Pahaad|self|Less junk|play|chips
+3n? What colours did you eat today? Can you find one more colour for tomorrow? || Aaj tumne kaunse colours khaaye? Can you find one more colour for tomorrow?
+# red-car-fuel|The Little Car and the Cola|Little Car Aur Cola|self|Less junk|adventure|car
+1n Kabir had a little red car called Zoom. At night, Kabir dreamed that Zoom could talk. || Kabir ke paas ek little red car thi, Zoom. One night, dream mein, Zoom could talk!
+1s! Kabir, I am thirsty! Give me some of your cola! || Kabir, I am thirsty! Mujhe apna cola do na!
+2k Good idea! Cola is so fizzy and fun! || Good idea! Cola is so fizzy and fun!
+2n Kabir had drunk cola at the party, and he had asked for more, and more. || Kabir ne party mein cola piya tha, aur usne bola, one more, one more.
+1n{engine} Zoom drank it all. Vroom! She raced off like a rocket. || Zoom ne sab pee liya. Vroom! Wo rocket jaisi fast bhaagi.
+1n Then, cough, cough, splutter. Zoom stopped in the middle of the road. || Phir, khau, khau, phut phut. Zoom stopped in the middle of the road.
+1s~ I have bubbles in my engine. I feel wobbly and cross. || Mere engine mein bubbles hain. I feel funny, and I am angry too.
+2k~ That is how I felt after the party too. First jumpy, then grumpy. || Party ke baad mujhe bhi aisa hi laga tha. First jumpy, then grumpy.
+1n A kind mechanic aunty opened the bonnet and shook her head. || Ek kind mechanic aunty ne bonnet open kiya. Oh no!
+1f Engines need the right fuel. Sweet and fizzy is only for a very small treat. || Engine ko right fuel chahiye. Sweet and fizzy is only for a small treat.
+1n{engine} She cleaned out the cola and filled in good fuel. Zoom hummed, soft and strong, all the way home. || Aunty ne cola clean kiya aur good fuel bhara. Zoom went home, soft and strong.
+1n In the morning, Kabir asked for coconut water. || Morning mein usne coconut water maanga.
+1k My tummy is an engine. I will give it good fuel, so I can go far. || My tummy is an engine. Main usey good fuel dunga, so I can go far.
+3n? What is your favourite good fuel? Banana? Curd rice? Make your engine sound for me! || What is your favourite good fuel? Banana? Curd rice? Apne engine ka sound sunao!
+# chips-mountain|The Chips Mountain|Chips Ka Mountain|self|Less junk|play|chips
 1n Crunch, crunch, crunch. Kabir loved chips more than anything. || Crunch, crunch, crunch. Kabir ko chips sabse zyada pasand the.
-2k If I were king, I would eat only chips. Breakfast, lunch and dinner! || Agar main king hota, toh main sirf chips khaata. Breakfast, lunch aur dinner!
-2n That afternoon, he found the snack box open. One packet. Then two. Then three. || Us din usey snack box khula mila. Ek packet. Phir do. Phir teen.
-1n He ate, and ate, and ate, until he sat behind a little mountain of empty packets. || Wo khaata gaya, khaata gaya, khaata gaya. Uske saamne khaali packets ka ek chhota pahaad ban gaya.
-1n At dinner there was his favourite pulao. But there was no place left in his tummy. || Dinner mein uska favourite pulao tha. Lekin uske pet mein jagah hi nahi thi.
-1n~ His mouth was dry. His tummy was tight as a drum. And he could not even play chase with Papa. || Uska mouth sookh raha tha. Pet drum jaisa tight tha. Wo Papa ke saath khel bhi nahi paaya.
-2k~ King Kabir does not feel like a king. || King Kabir ko king jaisa nahi lag raha.
-1p Chips are full of salt and oil. A few are fun. A mountain is too much for a small king. || Chips mein bahut salt aur oil hota hai. Thode se chips mazedaar hain. Poora pahaad chhote king ke liye bahut zyada hai.
-2n Papa gave him water, and they walked slowly around the building, hand in hand. || Papa ne usey paani diya, aur dono haath pakadkar building ke around dheere dheere chale.
-1n The next day they made a new royal rule. Chips on Saturday, in one small bowl. || Agle din unhone ek naya royal rule banaya. Chips sirf Saturday ko, ek chhote bowl mein.
-1n And for the other days? Roasted makhana, cucumber boats and peanuts. Crunch, crunch, crunch! || Aur baaki din? Roasted makhana, cucumber ki boats aur peanuts. Crunch, crunch, crunch!
-1k! These crunch too! And I still have space for pulao! || Ye bhi crunch karte hain! Aur pulao ke liye jagah bhi hai!
-3n? If you were king of snacks, what healthy snack would you choose for everyone? || Agar tum snacks ke king hote, toh sabke liye kaunsa healthy snack chunte?
-# one-brave-bite|One Brave Bite|Ek Brave Bite|self,brave|Healthy eating|play|broccoli
-1n There was something new on Kabir's plate. It looked like a tiny tree. || Kabir ki plate mein kuch naya tha. Wo ek chhote se tree jaisa dikh raha tha.
+2k If I were king, I would eat only chips. Breakfast, lunch and dinner! || Agar main king hota, I would eat only chips. Breakfast, lunch and dinner!
+2n That afternoon, he found the snack box open. One packet. Then two. Then three. || Us din snack box was open. One packet. Phir two. Phir three.
+1n He ate, and ate, and ate, until he sat behind a little mountain of empty packets. || Wo khaata gaya, khaata gaya, khaata gaya. Uske saamne empty packets ka little mountain ban gaya.
+1n At dinner there was his favourite pulao. But there was no place left in his tummy. || Dinner mein uska favourite pulao tha. But there was no space in his tummy.
+1n~ His mouth was dry. His tummy was tight as a drum. And he could not even play chase with Papa. || His mouth was dry. Tummy drum jaisa tight tha. Wo Papa ke saath play bhi nahi kar paaya.
+2k~ King Kabir does not feel like a king. || King Kabir does not feel like a king.
+1p Chips are full of salt and oil. A few are fun. A mountain is too much for a small king. || Chips mein bahut salt aur oil hota hai. A few are fun. Poora mountain is too much for a small king.
+2n Papa gave him water, and they walked slowly around the building, hand in hand. || Papa ne usey paani diya, aur dono slowly building ke around walk karne gaye, hand in hand.
+1n The next day they made a new royal rule. Chips on Saturday, in one small bowl. || Next day they made a new royal rule. Chips only on Saturday, ek small bowl mein.
+1n And for the other days? Roasted makhana, cucumber boats and peanuts. Crunch, crunch, crunch! || Aur other days? Roasted makhana, cucumber boats and peanuts. Crunch, crunch, crunch!
+1k! These crunch too! And I still have space for pulao! || These crunch too! Aur pulao ke liye space bhi hai!
+3n? If you were king of snacks, what healthy snack would you choose for everyone? || Agar tum snacks ke king hote, toh sabko kaunsa healthy snack dete?
+# one-brave-bite|One Brave Bite|Bas One Brave Bite|self,brave|Healthy eating|play|broccoli
+1n There was something new on Kabir's plate. It looked like a tiny tree. || Kabir ki plate mein kuch new tha. It looked like a tiny tree.
 1k I do not like it. || Mujhe ye pasand nahi.
-1m Have you tasted it? || Tumne taste kiya?
-1k No. But I know. || Nahi. Lekin mujhe pata hai.
-2n That week Kabir said no to pumpkin, no to spinach, and no to papaya, before even one bite. || Us week Kabir ne pumpkin ko mana kiya, palak ko mana kiya, papaya ko bhi mana kiya. Ek bite khaaye bina.
-1n On Friday, Zoya had a party. There were colourful wraps on the table. Everyone ate and said, wow! || Friday ko Zoya ki party thi. Table par colourful wraps the. Sabne khaaye aur bola, wow!
-1n~ Kabir said no again. So he sat with an empty plate and a noisy, hungry tummy. || Kabir ne phir mana kar diya. Toh wo khaali plate lekar baitha raha, aur uske pet mein chuhe daud rahe the.
-1g You do not have to like it. Just take one brave bite. || Pasand aana zaroori nahi hai. Bas ek brave bite lo.
-1n Kabir closed his eyes. He took one very small, very brave bite. Chew. Chew. Chew. || Kabir ne aankhein band ki. Usne ek chhota sa, brave sa bite liya. Chew. Chew. Chew.
-1k! Oh! It is crunchy! And a little sweet! || Oh! Ye toh crunchy hai! Aur thoda meetha bhi!
-2n He finished the whole wrap, and the hungry noises stopped. || Usne poora wrap kha liya, aur pet ki awaazein band ho gayi.
-1n At home, he looked at the tiny green tree on his plate. One brave bite. || Ghar par usne plate mein us chhote green tree ko dekha. Ek brave bite.
-1k This one, I do not love. But maybe next time. || Ye mujhe zyada pasand nahi aaya. Lekin shayad agli baar.
-1m That is perfect. You gave it a chance. || Bahut badhiya. Tumne usey ek chance diya.
-3n? Which food would you like to try with one brave bite? || Tum kaunsi cheez ek brave bite lekar try karna chahoge?
-# water-bottle|The Droopy Plant|Murjhaya Hua Plant|self|Drinking water|calm|plant
+1m Have you tasted it? || Did you taste it?
+1k No. But I know. || No. But I know.
+2n That week Kabir said no to pumpkin, no to spinach, and no to papaya, before even one bite. || Us week Kabir bola, no pumpkin, no palak, and no papaya. One bite bhi nahi khaaya!
+1n On Friday, Zoya had a party. There were colourful wraps on the table. Everyone ate and said, wow! || Friday ko Zoya ki party thi. Table par colourful wraps the. Everyone ate and said, wow!
+1n~ Kabir said no again. So he sat with an empty plate and a noisy, hungry tummy. || Kabir said no again. Toh wo empty plate lekar baitha raha, with a noisy, hungry tummy.
+1g You do not have to like it. Just take one brave bite. || You don't have to like it. Bas one brave bite lo.
+1n Kabir closed his eyes. He took one very small, very brave bite. Chew. Chew. Chew. || Kabir ne eyes close ki. Usne ek very small, very brave bite liya. Chew. Chew. Chew.
+1k! Oh! It is crunchy! And a little sweet! || Oh! It is crunchy! Aur thoda sweet bhi!
+2n He finished the whole wrap, and the hungry noises stopped. || Usne poora wrap kha liya, aur no more hungry noises.
+1n At home, he looked at the tiny green tree on his plate. One brave bite. || Ghar par usne plate mein us tiny green tree ko dekha. One brave bite.
+1k This one, I do not love. But maybe next time. || This one mujhe zyada pasand nahi aaya. But maybe next time.
+1m That is perfect. You gave it a chance. || Very good! You gave it a chance.
+3n? Which food would you like to try with one brave bite? || Tum kaunsa food one brave bite lekar try karna chahoge?
+# water-bottle|The Droopy Plant|Sad Plant Ko Paani Do|self|Drinking water|calm|plant
 1n Kabir had a plant named Pushpa on the balcony, and a blue water bottle for school. || Kabir ki balcony mein ek plant tha, Pushpa. Aur school ke liye ek blue water bottle thi.
-1n Every evening, the water bottle came home full. || Har shaam wo bottle bhari hui ghar aati thi.
-2k I was busy talking. I forgot to drink. || Main baatein kar raha tha. Paani peena bhool gaya.
+1n Every evening, the water bottle came home full. || Every evening wo bottle full ghar aati thi.
+2k I was busy talking. I forgot to drink. || I was busy talking. Paani peena bhool gaya.
 2n And he was so busy that he forgot Pushpa too. || Aur wo itna busy tha ki Pushpa ko bhi bhool gaya.
-1n One hot afternoon, Kabir's head felt heavy. His lips were dry. He did not even want to talk. || Ek garam dopahar mein Kabir ka sir bhaari lag raha tha. Uske lips sookh gaye the. Uska baat karne ka bhi mann nahi tha.
-1n~ He sat on the balcony, and there was Pushpa. Her leaves were hanging down, soft and sad. || Wo balcony mein baitha, aur wahan Pushpa thi. Uske patte neeche latak rahe the, udaas se.
-1k~ Mamma, Pushpa looks like I feel. || Mamma, Pushpa bilkul waisi lag rahi hai jaisa mujhe lag raha hai.
-1m You are both thirsty. Plants and people need water, a little bit, all day long. || Tum dono pyaase ho. Plants ko aur humein, dono ko din bhar thoda thoda paani chahiye.
-1n{drink} Kabir gave Pushpa a mug of water. Then he drank his own. Gulp, gulp, gulp. || Kabir ne Pushpa ko ek mug paani diya. Phir usne khud piya. Gat, gat, gat.
-2n They sat quietly together, a boy and a plant, both drinking. || Dono chupchaap saath baithe rahe, ek ladka aur ek plant, dono paani peete hue.
-1n By evening, Pushpa's leaves were standing up. And Kabir was talking again, about whales, and wheels, and why the sky is blue. || Shaam tak Pushpa ke patte khade ho gaye. Aur Kabir phir se baatein kar raha tha, whales ki, wheels ki, aur sky blue kyun hai.
-1k! Now my bottle comes home empty. One sip for each story I tell! || Ab meri bottle khaali ghar aati hai. Har story ke saath ek sip!
-3n? Shall we take a sip of water now, you and me? Gulp! How does it feel? || Chalo abhi ek sip paani peete hain, tum aur main. Gulp! Kaisa laga?
-# tablet-nap|The Tablet Takes a Nap|Tablet Ki Neend|self|Screen time|calm|tablet
-1n Kabir had a favourite show about trucks. He watched one. Then he watched one more. || Kabir ka ek favourite show tha, trucks ka. Usne ek dekha. Phir ek aur dekha.
-1k Just one more! Just one more! || Bas ek aur! Bas ek aur!
-2n Outside, the evening was golden. Dev rang the bell with his football. Kabir did not even look up. || Bahar shaam bahut sundar thi. Dev football lekar aaya aur bell bajayi. Kabir ne upar dekha bhi nahi.
-1n After a long time, his eyes were burning. His neck was stiff. And when Mamma took the tablet, a big scream came out of him. || Bahut der baad uski aankhein jalne lagi. Gardan mein dard tha. Aur jab Mamma ne tablet liya, toh wo zor se chillaya.
-1n~ That night he could not sleep. Trucks were still driving round and round in his head. || Us raat usey neend nahi aayi. Trucks abhi bhi uske dimaag mein gol gol ghoom rahe the.
-1k~ Mamma, my eyes are closed, but the show is still on. || Mamma, meri aankhein band hain, lekin show abhi bhi chal raha hai.
-1m Screens are very bright and very fast. Your brain needs time to slow down. Even the tablet needs a nap. || Screen bahut bright aur bahut fast hoti hai. Tumhare brain ko aaram ka time chahiye. Tablet ko bhi neend chahiye.
-2n So Kabir made a small bed for the tablet, with a napkin for a blanket. || Toh Kabir ne tablet ke liye ek chhota bed banaya, napkin ka blanket daalkar.
-1n The next day he watched one show. Then he tucked the tablet in. || Agle din usne ek show dekha. Phir usne tablet ko sula diya.
-2k~ Sleep well, tablet. || Aaram se so jao, tablet.
-1n! Then he ran out to Dev, and they made a real truck, from a real box, with a real, loud horn! || Phir wo Dev ke paas bhaaga, aur dono ne ek box se truck banaya, zor wale horn ke saath!
-1n~ That night, no trucks drove around in his head. Only a soft, sleepy moon. || Us raat uske dimaag mein koi truck nahi ghooma. Bas ek pyaara sa chand tha.
-3n? When your tablet takes a nap, what do you like to play? || Jab tumhara tablet so jaata hai, tab tum kya khelte ho?
+1n One hot afternoon, Kabir's head felt heavy. His lips were dry. He did not even want to talk. || Ek hot din Kabir's head felt heavy. His lips were dry. Uska baat karne ka bhi mann nahi tha.
+1n~ He sat on the balcony, and there was Pushpa. Her leaves were hanging down, soft and sad. || Wo balcony mein baitha, aur wahan Pushpa thi. Her leaves were hanging down, soft and sad.
+1k~ Mamma, Pushpa looks like I feel. || Mamma, Pushpa bilkul mere jaisi lag rahi hai.
+1m You are both thirsty. Plants and people need water, a little bit, all day long. || You are both thirsty. Plants ko aur humein, dono ko all day thoda thoda paani chahiye.
+1n{drink} Kabir gave Pushpa a mug of water. Then he drank his own. Gulp, gulp, gulp. || Kabir ne Pushpa ko ek mug paani diya. Phir usne khud piya. Gulp, gulp, gulp.
+2n They sat quietly together, a boy and a plant, both drinking. || Dono quietly saath baithe rahe, a boy and a plant, paani peete hue.
+1n By evening, Pushpa's leaves were standing up. And Kabir was talking again, about whales, and wheels, and why the sky is blue. || By evening Pushpa's leaves were standing up. Aur Kabir phir se baatein kar raha tha, whales ki, wheels ki, and why the sky is blue.
+1k! Now my bottle comes home empty. One sip for each story I tell! || Now my bottle comes home empty. Har story ke saath one sip!
+3n? Shall we take a sip of water now, you and me? Gulp! How does it feel? || Chalo abhi one sip paani peete hain, you and me. Gulp! Kaisa laga?
+# tablet-nap|The Tablet Takes a Nap|Tablet Ka Nap Time|self|Screen time|calm|tablet
+1n Kabir had a favourite show about trucks. He watched one. Then he watched one more. || Kabir ka ek favourite show tha, trucks ka. Usne one dekha. Phir one more.
+1k Just one more! Just one more! || One more! Bas one more!
+2n Outside, the evening was golden. Dev rang the bell with his football. Kabir did not even look up. || Bahar evening golden thi. Dev football lekar aaya aur bell bajayi. Kabir did not even look up.
+1n After a long time, his eyes were burning. His neck was stiff. And when Mamma took the tablet, a big scream came out of him. || Bahut der baad his eyes were hurting. His neck was hurting. Aur jab Mamma ne tablet liya, toh wo loud chillaya.
+1n~ That night he could not sleep. Trucks were still driving round and round in his head. || That night wo so nahi paaya. Trucks abhi bhi uske head mein round and round ghoom rahe the.
+1k~ Mamma, my eyes are closed, but the show is still on. || Mamma, my eyes are closed, lekin show abhi bhi on hai.
+1m Screens are very bright and very fast. Your brain needs time to slow down. Even the tablet needs a nap. || Screen bahut bright aur bahut fast hoti hai. Your brain needs to slow down. Even the tablet needs a nap.
+2n So Kabir made a small bed for the tablet, with a napkin for a blanket. || Toh Kabir ne tablet ke liye ek small bed banaya, napkin ka blanket daalkar.
+1n The next day he watched one show. Then he tucked the tablet in. || Next day usne one show dekha. Phir usne tablet ko sula diya.
+2k~ Sleep well, tablet. || Sleep well, tablet.
+1n! Then he ran out to Dev, and they made a real truck, from a real box, with a real, loud horn! || Phir wo Dev ke paas bhaaga, aur dono ne real box se real truck banaya, with a loud, loud horn!
+1n~ That night, no trucks drove around in his head. Only a soft, sleepy moon. || That night, no trucks in his head. Bas ek soft, sleepy moon.
+3n? When your tablet takes a nap, what do you like to play? || Jab tumhara tablet nap leta hai, what do you like to play?
 # lost-blue-car|Where Is Bluey?|Bluey Kahan Hai?|self|Tidying up|play|blocks
-1n Kabir's room was a wonderful mess. Blocks here, puzzles there, crayons everywhere. || Kabir ke room mein sab kuch bikhra hua tha. Blocks yahan, puzzles wahan, crayons har jagah.
-1p Time to put the toys to bed, Kabir. || Toys ko unki jagah rakhne ka time ho gaya, Kabir.
-1k Later, Papa. Later, later, later. || Baad mein, Papa. Baad mein, baad mein, baad mein.
-2n Every day the mess grew a little taller. || Har din wo dher thoda aur bada hota gaya.
-1n One morning Kabir wanted Bluey, his best blue car. He looked under the blocks. He looked under the puzzles. No Bluey. || Ek subah Kabir ko Bluey chahiye thi, uski best blue car. Usne blocks ke neeche dekha. Puzzles ke neeche dekha. Bluey nahi mili.
-1n{crash} Then, crunch! He stepped on a block. Ouch! He sat down and cried. || Phir, crunch! Uska pair ek block par pad gaya. Ouch! Wo baithkar rone laga.
-1k~ The mess ate my Bluey, and it bit my foot. || Is mess ne meri Bluey kha li, aur mere pair ko kaat liya.
-1p Shall we help the toys find their homes? I will do the books. You do the wheels. || Chalo toys ko unke ghar pahunchate hain? Main books rakhta hoon. Tum wheels wale toys rakho.
-1n Blocks in the red box. Crayons in the tin. One by one, they sang a tidy song. || Blocks red box mein. Crayons tin mein. Ek ek karke, gaana gaate hue.
-2n The floor came back. It was brown! Kabir had almost forgotten. || Floor phir se dikhne laga. Wo brown tha! Kabir toh bhool hi gaya tha.
-1n! And there, under the very last cushion, was Bluey! || Aur wahan, aakhri cushion ke neeche, Bluey thi!
-1k! When my toys have a home, I can always find them! || Jab toys ka apna ghar hota hai, toh wo hamesha mil jaate hain!
-2n Now, before dinner, Kabir parks Bluey in her own garage. A shoe box, with her name on it. || Ab dinner se pehle Kabir Bluey ko uske garage mein park karta hai. Ek shoe box, jis par uska naam likha hai.
-3n? Where do your toys sleep at night? Does your favourite toy have a home? || Raat ko tumhare toys kahan sote hain? Kya tumhare favourite toy ka apna ghar hai?
-# nail-castle|The Tiny Mud Castles|Chhote Mitti Ke Castle|self|Nail cutting|play|castle
-1n Snip, snip! Kabir did not like that sound. It was the sound of the nail cutter. || Kit, kit! Kabir ko ye awaaz pasand nahi thi. Ye nail cutter ki awaaz thi.
-1k No! My nails want to grow and grow! || Nahi! Mere nails ko aur bada hona hai!
-1n So his nails grew. And under each nail, a little bit of mud moved in. || Toh nails badhte gaye. Aur har nail ke neeche thodi thodi mitti aa gayi.
-2n Kabir looked at them closely. They looked like ten tiny mud castles. || Kabir ne dhyaan se dekha. Wo das chhote mitti ke castle jaise lag rahe the.
-1n One day he was hugging Mamma, and oh no! His long nail scratched her cheek. || Ek din wo Mamma ko hug kar raha tha, aur arre! Uske lambe nail se Mamma ke gaal par scratch lag gaya.
-1n~ That night he scratched himself too, on the tummy. It burned. || Us raat usne khud ko bhi scratch kar diya, pet par. Bahut jalan hui.
-1k~ My nails are being mean. || Mere nails sabko hurt kar rahe hain.
-1m Nails are not mean. They are just too long. When we cut them, it does not hurt, because nails cannot feel. || Nails bure nahi hain. Bas bahut lambe ho gaye hain. Kaatne se dard nahi hota, kyunki nails ko kuch feel nahi hota.
-2n Kabir touched a nail. He touched a hair. It was true. They could not feel. || Kabir ne apna nail chhua. Phir apna baal chhua. Sach mein, unhe kuch feel nahi hota.
-1n{click} So he put his hand in Mamma's hand. Snip! Goodbye, castle one. Snip! Goodbye, castle two. || Toh usne apna haath Mamma ke haath mein diya. Kit! Bye bye, castle ek. Kit! Bye bye, castle do.
-1n He gave each nail a funny name, and ten little moons fell on the paper. || Usne har nail ko ek funny naam diya, aur das chhote chhote chand paper par gire.
-1k Now my hands are soft. Good hands for hugging. || Ab mere haath soft hain. Hug karne wale haath.
-3n? Look at your ten fingers. Shall we give each one a funny name? || Apni das ungliyon ko dekho. Kya hum har ungli ko ek funny naam dein?
+1n Kabir's room was a wonderful mess. Blocks here, puzzles there, crayons everywhere. || Kabir's room was a big mess. Blocks yahan, puzzles wahan, crayons everywhere.
+1p Time to put the toys to bed, Kabir. || Time to put the toys to bed, Kabir. Chalo!
+1k Later, Papa. Later, later, later. || Later, Papa. Later, later, later.
+2n Every day the mess grew a little taller. || Every day wo mess got bigger and bigger.
+1n One morning Kabir wanted Bluey, his best blue car. He looked under the blocks. He looked under the puzzles. No Bluey. || One morning Kabir ko Bluey chahiye thi, his best blue car. Usne blocks ke neeche dekha. Puzzles ke neeche dekha. No Bluey.
+1n{crash} Then, crunch! He stepped on a block. Ouch! He sat down and cried. || Phir, crunch! He stepped on a block. Ouch! Wo baithkar cry karne laga.
+1k~ The mess ate my Bluey, and it bit my foot. || Is mess ne meri Bluey kha li! And it bit my foot!
+1p Shall we help the toys find their homes? I will do the books. You do the wheels. || Shall we help the toys find their homes? Main books rakhta hoon. Tum wheels wale toys rakho.
+1n Blocks in the red box. Crayons in the tin. One by one, they sang a tidy song. || Blocks red box mein. Crayons tin mein. One by one, tidy song gaate hue.
+2n The floor came back. It was brown! Kabir had almost forgotten. || Floor phir se dikhne laga. It was brown! Kabir toh bhool hi gaya tha.
+1n! And there, under the very last cushion, was Bluey! || Aur wahan, under the last cushion, was Bluey!
+1k! When my toys have a home, I can always find them! || Jab mere toys ka ghar hota hai, I can always find them!
+2n Now, before dinner, Kabir parks Bluey in her own garage. A shoe box, with her name on it. || Ab dinner se pehle Kabir Bluey ko uske garage mein park karta hai. Ek shoe box, with her name on it.
+3n? Where do your toys sleep at night? Does your favourite toy have a home? || Where do your toys sleep at night? Kya tumhare favourite toy ka apna ghar hai?
+# nail-castle|The Tiny Mud Castles|Tiny Mud Ke Castles|self|Nail cutting|play|castle
+1n Snip, snip! Kabir did not like that sound. It was the sound of the nail cutter. || Snip, snip! Kabir did not like that sound. Ye nail cutter ka sound tha.
+1k No! My nails want to grow and grow! || No! My nails want to grow and grow!
+1n So his nails grew. And under each nail, a little bit of mud moved in. || Toh nails grow karte gaye. Aur har nail ke neeche thoda thoda mud aa gaya.
+2n Kabir looked at them closely. They looked like ten tiny mud castles. || Kabir ne close se dekha. They looked like ten tiny mud castles.
+1n One day he was hugging Mamma, and oh no! His long nail scratched her cheek. || One day wo Mamma ko hug kar raha tha, aur oh no! His long nail scratched Mamma's cheek.
+1n~ That night he scratched himself too, on the tummy. It burned. || That night usne khud ko bhi scratch kar diya, on the tummy. Ouch!
+1k~ My nails are being mean. || My nails sabko hurt kar rahe hain.
+1m Nails are not mean. They are just too long. When we cut them, it does not hurt, because nails cannot feel. || Nails bad nahi hain. They are just too long. Cut karne se hurt nahi hota, because nails cannot feel.
+2n Kabir touched a nail. He touched a hair. It was true. They could not feel. || Kabir ne ek nail touch kiya. Phir ek hair touch kiya. It was true. They could not feel.
+1n{click} So he put his hand in Mamma's hand. Snip! Goodbye, castle one. Snip! Goodbye, castle two. || Toh usne apna haath Mamma ke haath mein diya. Snip! Goodbye, castle one. Snip! Goodbye, castle two.
+1n He gave each nail a funny name, and ten little moons fell on the paper. || Usne har nail ko ek funny naam diya, aur ten little moons paper par gire.
+1k Now my hands are soft. Good hands for hugging. || Now my hands are soft. Good hands for hugging.
+3n? Look at your ten fingers. Shall we give each one a funny name? || Look at your ten fingers. Kya hum har finger ko ek funny naam dein?
 # haircut-astronaut|The Haircut Astronaut|Haircut Wala Astronaut|self,brave|Haircut|adventure|rocket
-1n Kabir's hair had grown right over his eyes. But he did not want a haircut. || Kabir ke baal uski aankhon tak aa gaye the. Lekin usey haircut nahi chahiye tha.
-1k The scissors are loud. And the hair tickles. No! || Scissors ki awaaz zor se aati hai. Aur baal chubhte hain. Nahi!
-2n So he kept his hair. He blew it up. Phoo! It fell right back down. || Toh usne baal nahi kaate. Usne phoonk maari. Phoo! Baal phir neeche aa gaye.
-1n In the park, Dev threw a ball. Kabir could not see it. Bonk! It hit his nose. || Park mein Dev ne ball phenki. Kabir ko dikhi hi nahi. Dhap! Ball uski naak par lagi.
-2n~ Then he walked into a bush, because the bush was hiding behind his hair. || Phir wo ek bush mein ghus gaya, kyunki usey baalon ke peeche se kuch dikh nahi raha tha.
-1k~ Papa, I miss seeing things. || Papa, mujhe theek se kuch dikhta nahi.
-1p Do you know, astronauts wear a big cape before they fly? And they sit in a chair that goes up, up, up. || Pata hai, astronauts bhi udne se pehle special suit pehnte hain. Aur aisi chair par baithte hain jo upar jaati hai.
-1n! At the salon, the chair hissed and rose. Kabir wore the cape. Five, four, three, two, one! || Salon mein chair upar uthi. Kabir ne cape pehni. Five, four, three, two, one!
-2n The barber aunty showed him the scissors first. She let him hear them. Snip, snip. Not so scary. || Salon wali aunty ne pehle usey scissors dikhaye. Awaaz sunayi. Kit, kit. Itni darawni nahi thi.
-1n Kabir held Papa's hand when it tickled. He breathed in. He breathed out. || Jab baal chubhe, Kabir ne Papa ka haath pakda. Lambi saans li. Phir chhodi.
-1n{magic} And then, hello world! He saw the lights, the mirror, and one very smart astronaut. || Aur phir, hello world! Usey lights dikhi, mirror dikha, aur ek smart sa astronaut dikha.
-1k! I can see everything! Papa, throw me a ball! || Mujhe sab dikh raha hai! Papa, ball phenko!
-3n? If your chair could fly to space, which planet would you visit first? || Agar tumhari chair space mein ja sakti, toh tum pehle kaunse planet par jaate?
+1n Kabir's hair had grown right over his eyes. But he did not want a haircut. || Kabir ke hair uski eyes tak aa gaye the. Lekin usey haircut nahi chahiye tha.
+1k The scissors are loud. And the hair tickles. No! || Scissors are loud. Aur hair tickle karte hain. No!
+2n So he kept his hair. He blew it up. Phoo! It fell right back down. || Toh usne hair cut nahi kiye. He blew them up. Phoo! Hair phir neeche aa gaye.
+1n In the park, Dev threw a ball. Kabir could not see it. Bonk! It hit his nose. || Park mein Dev threw a ball. Kabir could not see it. Dhap! Ball uski nose par lagi.
+2n~ Then he walked into a bush, because the bush was hiding behind his hair. || Phir wo ek bush mein ghus gaya, kyunki bush uske hair ke peeche hide kar raha tha.
+1k~ Papa, I miss seeing things. || Papa, mujhe kuch theek se nahi dikhta.
+1p Do you know, astronauts wear a big cape before they fly? And they sit in a chair that goes up, up, up. || Pata hai, astronauts bhi fly karne se pehle big cape pehnte hain. Aur unki chair goes up, up, up.
+1n! At the salon, the chair hissed and rose. Kabir wore the cape. Five, four, three, two, one! || Salon mein chair went up. Kabir ne cape pehni. Five, four, three, two, one!
+2n The barber aunty showed him the scissors first. She let him hear them. Snip, snip. Not so scary. || Salon wali aunty ne pehle usey scissors dikhaye. Aur unka sound sunaya. Snip, snip. Not so scary.
+1n Kabir held Papa's hand when it tickled. He breathed in. He breathed out. || Jab tickle hua, Kabir held Papa's hand. Breathe in. Breathe out.
+1n{magic} And then, hello world! He saw the lights, the mirror, and one very smart astronaut. || Aur phir, hello world! Usey lights dikhi, mirror dikha, aur ek very smart astronaut dikha.
+1k! I can see everything! Papa, throw me a ball! || I can see everything! Papa, ball throw karo!
+3n? If your chair could fly to space, which planet would you visit first? || Agar tumhari chair space mein ja sakti, which planet would you visit first?
 # wiggle-dance|The Wiggle Dance|Wiggle Wala Dance|self|Toilet on time|play|door
-1n Kabir was building the tallest tower in the world. And he was wiggling. || Kabir duniya ka sabse bada tower bana raha tha. Aur wo hil raha tha.
+1n Kabir was building the tallest tower in the world. And he was wiggling. || Kabir world ka sabse big tower bana raha tha. And he was wiggling.
 1m Kabir, do you need to go to the toilet? || Kabir, kya tumhe toilet jaana hai?
-1k No, no! I am only dancing! || Nahi, nahi! Main toh bas dance kar raha hoon!
-2n He crossed his legs. He hopped on one foot. He put on one more block. || Usne pair cross kiye. Ek pair par kooda. Ek aur block rakha.
-1n The wiggle got bigger. And bigger. And then, oh no. It was too late. || Wiggle aur bada hua. Aur bada. Aur phir, oh no. Bahut der ho gayi.
-1n~ His shorts were wet. His socks were wet. Kabir's eyes were wet too. || Uski shorts geeli ho gayi. Socks bhi geele. Kabir ki aankhein bhi geeli ho gayi.
-1k~ I did not want to leave my tower. || Main apna tower chhodna nahi chahta tha.
-1m It is all right. Accidents happen to everyone. We will clean it up together. || Koi baat nahi. Aisa sabke saath hota hai. Hum milkar saaf kar lenge.
-1m When your body wiggles, it is sending you a message. It says, please go now! || Jab tumhari body aise hilti hai, toh wo tumhe message bhej rahi hai. Wo bolti hai, please abhi jao!
-2n And the tower? The tower waited. It did not fall. Towers are good at waiting. || Aur tower? Tower ne wait kiya. Wo gira nahi. Towers ko wait karna aata hai.
-1n The next day, Kabir felt the wiggle again. He looked at his tower. || Agle din Kabir ko phir se wiggle hua. Usne apne tower ko dekha.
-1k! Wait here, tower! I have a message! || Yahin ruko, tower! Mujhe message aaya hai!
-1n{flush} He ran to the toilet just in time. Flush! Then he washed his hands and came back, dry and proud. || Wo time par toilet pahunch gaya. Flush! Phir usne haath dhoye aur wapas aaya, sookha aur khush.
-3n? Your body sends messages. How does it tell you it is hungry? How does it tell you it is sleepy? || Tumhari body bhi message bhejti hai. Bhookh lagne par wo kya bolti hai? Neend aane par kya bolti hai?
+1k No, no! I am only dancing! || No, no! I am only dancing, Mamma!
+2n He crossed his legs. He hopped on one foot. He put on one more block. || Usne legs cross kiye. One foot par jump kiya. One more block rakha.
+1n The wiggle got bigger. And bigger. And then, oh no. It was too late. || Wiggle got bigger. And bigger. Aur phir, oh no. It was too late.
+1n~ His shorts were wet. His socks were wet. Kabir's eyes were wet too. || His shorts were wet. His socks were wet. Kabir ki eyes bhi wet thi.
+1k~ I did not want to leave my tower. || Mamma, I did not want to leave my tower.
+1m It is all right. Accidents happen to everyone. We will clean it up together. || Koi baat nahi. Accidents happen to everyone. We will clean it up together.
+1m When your body wiggles, it is sending you a message. It says, please go now! || Jab tumhari body wiggle karti hai, wo tumhe message bhej rahi hai. It says, please go now!
+2n And the tower? The tower waited. It did not fall. Towers are good at waiting. || Aur tower? Tower ne wait kiya. It did not fall. Towers are good at waiting.
+1n The next day, Kabir felt the wiggle again. He looked at his tower. || Next day Kabir felt the wiggle again. Usne apne tower ko dekha.
+1k! Wait here, tower! I have a message! || Wait here, tower! I have a message!
+1n{flush} He ran to the toilet just in time. Flush! Then he washed his hands and came back, dry and proud. || Wo run karke time par toilet pahunch gaya. Flush! Phir usne hands wash kiye aur wapas aaya, dry and proud.
+3n? Your body sends messages. How does it tell you it is hungry? How does it tell you it is sleepy? || Your body sends messages. Jab tum hungry ho, wo kya bolti hai? Jab tum sleepy ho, wo kya bolti hai?

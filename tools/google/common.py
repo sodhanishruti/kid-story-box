@@ -1,7 +1,26 @@
 import json,re,os,base64,urllib.request,urllib.error,time,io,wave,numpy as np
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../');lex=dict(l.split()[:2] for l in open(R+'tools/lex.txt') if len(l.split())>=2)
-dev=lambda t:re.sub(r"[A-Za-z']+",lambda m:lex.get(m.group(0).lower(),m.group(0)),t)
-S=json.load(open(R+'stories.json'))
+# words spelled the same in Hindi and English: decide from the neighbours
+EN_ONLY={'hat','band','has','pair','sir','la','ha'}
+def _hi(w,pv,nx,gap):
+  if w in EN_ONLY:return False
+  if w=='the':return gap!=' ' or nx in('aur','ki','jab','jo','toh','par','and','but','in','with','ek','on','')
+  if w=='is':return nx in('smell','mess','week','side','happy','tooth')
+  if w=='us':return pv not in('ask','forget','let','like','with')
+  if w=='in':return pv=='fell' and nx=='words'
+  if w=='so':return nx in('gaya','gayi','gaye','rahe','raha','rahi','nahi')
+  if w=='do':return gap!=' ' and pv in('hug','mujhe','aane','time','aur') or nx=='na' or pv=='nikaal'
+  if w=='sun':return nx in('rahi','raha','liya','li')
+  if w=='let':return nx in('gaya','gayi','gaye')
+  if w=='mat':return pv!='blue'
+  return True
+def dev(t):
+  T=list(re.finditer(r"[A-Za-z']+",t));o='';e=0
+  for i,m in enumerate(T):
+    w=m.group(0).lower();pv=T[i-1].group(0).lower() if i else '';nx=T[i+1].group(0).lower() if i+1<len(T) else '';gap=t[m.end():T[i+1].start()] if i+1<len(T) else ''
+    o+=t[e:m.start()]+(lex[w] if w in lex and _hi(w,pv,nx,gap) else m.group(0));e=m.end()
+  return o+t[e:]
+S=json.load(open('next.json' if os.path.exists('next.json') else R+'stories.json'))   # the text to record
 CAST=dict(n='Sulafat',k='Leda',m='en-in-assistant-3',p='en-in-assistant-11',o='en-in-storyteller-9',t='en-in-podcaster-1',f='en-in-tutor-7',g='Zephyr',b='Autonoe',s='Laomedeia',a='Puck',L='Algenib')
 LANG=dict(hi='natural, everyday Hinglish, the way a young Bangalore family talks at home',en='simple English with a gentle Indian accent')
 WHO=dict(n='A warm, soothing Indian woman telling a bedtime story to a four-year-old beside her. Unhurried and clear, with a smile in the voice.',

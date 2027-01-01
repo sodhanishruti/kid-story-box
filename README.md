@@ -1,6 +1,6 @@
 # Kabir's story box
 
-A mobile-first audiobook app with 100 narrated stories for a 4-year-old, in simple English and conversational Hinglish. It is a static site: no server and no build step.
+A mobile-first audiobook app with 100+ narrated stories for a 4-year-old, in simple English and conversational Hinglish. It is a static site: no server and no build step.
 
 ## Run it
 
@@ -56,7 +56,7 @@ You need `ffmpeg`, the packages in `tools/requirements.txt`, a key in the `GEMIN
 python join.py
 ```
 
-`record-day.sh` records until the free daily limit is reached, then checks every line and queues skipped ones for the next run. `join.py` writes finished stories and their timings to `tools/google/app/`. Voices are set in `CAST` in `common.py`.
+The text to record is `next.json` (the same text as `tools/stories/`); the app's own `stories.json` keeps the old text of a story until its new recording is finished. English is recorded first, then Hinglish. `record-day.sh` records until the free daily limit is reached, then checks every line and queues skipped ones for the next run. `join.py` writes finished stories and their timings to `tools/google/app/`. Voices are set in `CAST` in `common.py`.
 
 ## Credits
 
