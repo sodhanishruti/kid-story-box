@@ -25,7 +25,11 @@ def req(p):
   np.save(('raw/' if ok else 'bad-')+p['name']+'.npy',x);return 'ok' if ok else 'bad'
 if __name__=='__main__':
   # one model, all of today's free requests; run check.py on new batches afterwards
-  model=sys.argv[1];T=[p for p in pending() if p['model']==model];D=time.strftime('%m%d%H%M')
+  model=sys.argv[1];A=pending();T=[p for p in A if p['model']==model]
+  if 'lite' in model:   # spare requests: same narrator voice for parts the main model cannot reach today (EXTRA=all once its limit is used up)
+    N=[p for p in A if 'lite' not in p['model']];N=N if os.environ.get('EXTRA')=='all' else N[10:][::-1]
+    for p in N[:max(0,10-len(T))]:p['model']=model;T.append(p)
+  D=time.strftime('%m%d%H%M')
   for i,p in enumerate(T):p['name']=f"{p['l']}-{''.join(p['who'])}-{D}-{i:02d}";p['tx']=[ID[s]['lines'][j][6 if p['l']=='hi' else 5] for s,j in p['lines']]
   L=threading.Lock();stop=[0]
   def w():
